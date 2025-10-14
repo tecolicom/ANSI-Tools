@@ -1,27 +1,27 @@
-[submodule "ansiecho"]
-	path = ansiecho
+[submodule "App-ansiecho"]
+	path = App-ansiecho
 	url = https://github.com/tecolicom/App-ansiecho.git
-[submodule "ansiexpand"]
-	path = ansiexpand
+[submodule "App-ansiexpand"]
+	path = App-ansiexpand
 	url = https://github.com/tecolicom/App-ansiexpand.git
-[submodule "Tabs"]
-	path = Tabs
+[submodule "Text-ANSI-Tabs"]
+	path = Text-ANSI-Tabs
 	url = https://github.com/tecolicom/Text-ANSI-Tabs.git
-[submodule "Printf"]
-	path = Printf
+[submodule "Text-ANSI-Printf"]
+	path = Text-ANSI-Printf
 	url = https://github.com/tecolicom/Text-ANSI-Printf.git
 [submodule "Term-ANSIColor-Concise"]
 	path = Term-ANSIColor-Concise
 	url = https://github.com/tecolicom/Term-ANSIColor-Concise.git
-[submodule "ansifold"]
-	path = ansifold
+[submodule "App-ansifold"]
+	path = App-ansifold
 	url = https://github.com/tecolicom/App-ansifold.git
-[submodule "ansicolumn"]
-	path = ansicolumn
+[submodule "App-ansicolumn"]
+	path = App-ansicolumn
 	url = https://github.com/tecolicom/App-ansicolumn.git
-[submodule "Fold"]
-	path = Fold
+[submodule "Text-ANSI-Fold"]
+	path = Text-ANSI-Fold
 	url = https://github.com/tecolicom/Text-ANSI-Fold.git
-[submodule "Fold-Util"]
-	path = Fold-Util
+[submodule "Text-ANSI-Fold-Util"]
+	path = Text-ANSI-Fold-Util
 	url = https://github.com/tecolicom/Text-ANSI-Fold-Util.git
