@@ -25,3 +25,6 @@
 [submodule "Text-ANSI-Fold-Util"]
 	path = Text-ANSI-Fold-Util
 	url = https://github.com/tecolicom/Text-ANSI-Fold-Util.git
+[submodule "App-ansised"]
+	path = App-ansised
+	url = https://github.com/tecolicom/App-ansised.git
