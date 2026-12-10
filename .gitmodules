@@ -28,3 +28,6 @@
 [submodule "App-ansised"]
 	path = App-ansised
 	url = https://github.com/tecolicom/App-ansised.git
+[submodule "App-ansisubstr"]
+	path = App-ansisubstr
+	url = https://github.com/tecolicom/App-ansisubstr.git
